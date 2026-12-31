@@ -58,7 +58,7 @@ National ID	Credit Score	Active Defaults	Active Loans
   - Maximum 3 active loans
 
 - **Embedded Salary and Credit Mocks**:
-  - For deployment and grading purposes, the salary (`/verify-salary`) and credit (`/check-credit`) services are included as internal mocks.
+  - For deployment , the salary (`/verify-salary`) and credit (`/check-credit`) services are included as internal mocks.
   - If a `national_id` is not found, the loan is declined with a clear reason.
   - Internal errors are handled gracefully with appropriate HTTP status codes.
 
@@ -67,5 +67,5 @@ National ID	Credit Score	Active Defaults	Active Loans
   - They include **full error handling** and **retry logic** for real external service calls.
   - These are included for reference and demonstrate how your microservices would work in a production environment.
 
-- This setup ensures the **embedded API works fully self-contained** for grading, while the original services remain as a reference for proper production-grade error handling.
+
 
